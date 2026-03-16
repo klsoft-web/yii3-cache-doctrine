@@ -1,0 +1,31 @@
+{
+    "name": "klsoft/yii3-cache-doctrine",
+    "type": "library",
+    "description": "The package provides the PSR-16 cache using the Doctrine ORM",
+    "homepage": "https://github.com/klsoft-web/yii3-cache-doctrine",
+    "keywords": [
+        "cache",
+        "psr-16",
+        "orm",
+        "doctrine",
+        "yii3"
+    ],
+    "license": "MIT",
+    "require": {
+        "psr/simple-cache": "^2.0|^3.0",
+        "klsoft/yii3-doctrine": "^1.0"
+    },
+    "extra": {
+        "config-plugin-options": {
+            "source-directory": "config"
+        },
+        "config-plugin": {
+            "params": "params.php"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Klsoft\\Yii3CacheDoctrine\\": "src"
+        }
+    }
+}
