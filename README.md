@@ -21,13 +21,13 @@ composer require klsoft/yii3-cache-doctrine
 Create the database schema:
 
 ```bash
-APP_ENV=dev ./yii doctrine:orm:schema-tool:create
+./yii doctrine:orm:schema-tool:create
 ```
 
 Update the database schema:
 
 ```bash
-APP_ENV=dev ./yii doctrine:orm:schema-tool:update --force 
+./yii doctrine:orm:schema-tool:update --force 
 ```
 
 
